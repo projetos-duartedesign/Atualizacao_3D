@@ -152,6 +152,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -930,7 +931,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="corpo_dormitorio" Title="Corpo Dormitorio" Enable="true">
@@ -1002,6 +1003,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -1781,7 +1783,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="corpo_home_office" Title="Corpo Home Office" Enable="true">
@@ -1853,6 +1855,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -2626,7 +2629,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="corpo_interno" Title="Corpo Interno" Enable="true">
@@ -2698,6 +2701,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -3477,7 +3481,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="corpos" Title="Corpos" Enable="true">
@@ -3551,6 +3555,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -4330,7 +4335,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
   </Group>
@@ -4500,6 +4505,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -5279,7 +5285,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="fitas_de_borda_frontal" Title="Fitas de Borda Frontal" Enable="true">
@@ -5351,6 +5357,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -6130,7 +6137,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="fitas_de_borda_porta_espelho" Title="Fitas de Borda Porta com Espelho" Enable="true">
@@ -6202,6 +6209,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -6981,7 +6989,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="fitas_de_borda_puxador" Title="Fitas de borda Puxador" Enable="true">
@@ -7053,6 +7061,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -7832,7 +7841,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="postforming" Title="Postforming" Enable="true">
@@ -7914,6 +7923,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -8693,7 +8703,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="paineis" Title="Paineis" Enable="true">
@@ -8765,6 +8775,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -9544,7 +9555,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
   </Group>
@@ -9803,6 +9814,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -10582,7 +10594,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="portas" Title="Portas" Enable="true">
@@ -10654,6 +10666,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -11433,7 +11446,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="portas_e_frentes" Title="Portas e Frentes" Enable="true">
@@ -11505,6 +11518,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -12285,7 +12299,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\Palha Indiana\\PALHA_INDIANA.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
     <MaterialOption Name="portas_e_frentes_pintadas" Title="Portas e Frentes Pintadas" Enable="true">
@@ -12307,6 +12321,7 @@
         <string Enable="true">Biblioteca\\materials\\Pintura\\LACA_FOSCO_3.skm</string>
         <string Enable="true">Biblioteca\\materials\\Pintura\\LACA_FOSCO_4.skm</string>
         <string Enable="true">Biblioteca\\materials\\Pintura\\NUDE_PIN_CT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
   </Group>
@@ -13284,6 +13299,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -14063,7 +14079,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
   </Group>
@@ -14137,6 +14153,7 @@
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\FREVO_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GAIA.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GALES.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GOLDEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFEN.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GRAFITO.skm</string>
@@ -14916,7 +14933,7 @@
         <string Enable="true">Biblioteca\\materials\\MDP\\ARAUCO\\PRETO_TX_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\BERNECK\\GENGIBRE_MDP.skm</string>
         <string Enable="true">Biblioteca\\materials\\MDP\\DURATEX\\CARVALHO_HANOVER_MDP.skm</string>
-        <string Enable="true">Biblioteca\\materials\\MDF\\ARAUCO\\GINGER_MATT.skm</string>
+        <string Enable="true">Biblioteca\\materials\\MDF\\LEO MADEIRAS\\CARVALHO_AMENDOA_LEO217.skm</string>
       </Materials>
     </MaterialOption>
   </Group>
