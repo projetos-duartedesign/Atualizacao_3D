@@ -768,9 +768,9 @@
     <Attribute subcategory='Cabideiro Oblongo' title='Distância entre furos cabideiro oblongo' name='wpsgdistanciaentrefuroscabideirooblongo' value='32' image='wpsgdistanciaentrefuroscabideirooblongo.png'/>
     <!-- RODIZIO SILICONE -->
     <Attribute subcategory='Rodizio Silicone' title='Opção de freio' name='wpsgfreiorodiziosilicone' value='0' image='wpsgfreiorodiziosilicone.png'/>
-    <Attribute subcategory='Kit Led Linear' title='Largura Rebaixo Kit Led' name='wpsglargurarecortekitled' value='17' image='wpsglargurarecortekitled.png'/>
-    <Attribute subcategory='Kit Led Linear' title='Profundidade Rebaixo Kit Led' name='wpsgprofundidaderecortekitled' value='10' image='wpsgprofundidaderecortekitled.png'/>
-    <Attribute subcategory='Kit Led Linear' title='Diâmetro Ferramenta Rebaixo Kit Led' name='wpsgdiamentrofresarebaixokitled' value='8' image='wpsgdiamentrofresarebaixokitled.png'/>
+    <Attribute subcategory='Kit Led Linear' title='Largura Rebaixo Kit Led' name='wpsglargurarecortekitled' value='19' image='wpsglargurarecortekitled.png'/>
+    <Attribute subcategory='Kit Led Linear' title='Profundidade Rebaixo Kit Led' name='wpsgprofundidaderecortekitled' value='8' image='wpsgprofundidaderecortekitled.png'/>
+    <Attribute subcategory='Kit Led Linear' title='Diâmetro Ferramenta Rebaixo Kit Led' name='wpsgdiamentrofresarebaixokitled' value='6' image='wpsgdiamentrofresarebaixokitled.png'/>
     <Attribute subcategory='Suporte Maori' title='Distancia primeiro suporte maori' name='wpsgdistanciaprimeirosuportemaori' value='40' image='wpsgdistanciaprimeirosuportemaori.png'/>
     <Attribute subcategory='Suporte Maori' title='Distancia ultimo suporte maori' name='wpsgdistanciaultimosuportemaori' value='40' image='wpsgdistanciaultimosuportemaori.png'/>
     <Attribute subcategory='Suporte Maori' title='Vao ideal suporte maori' name='wpsgvaoidealsuportemaori' value='220' image='wpsgvaoidealsuportemaori.png'/>
